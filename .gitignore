@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Large model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Dataset archives
+*.zip
+Dataset/Original_Zip/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+.DS_Store
+Thumbs.db

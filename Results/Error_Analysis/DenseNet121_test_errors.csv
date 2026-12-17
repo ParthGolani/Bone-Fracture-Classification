@@ -1,0 +1,614 @@
+image_id,image_path,fractured,zip_member,true_label,predicted_label,fracture_probability,error_type
+IMG0000550.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000550.jpg,0,FracAtlas/images/Non_fractured/IMG0000550.jpg,0,0,0.0005691618,Correct
+IMG0003580.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003580.jpg,0,FracAtlas/images/Non_fractured/IMG0003580.jpg,0,0,0.0004084543,Correct
+IMG0000826.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000826.jpg,0,FracAtlas/images/Non_fractured/IMG0000826.jpg,0,0,0.0011616849,Correct
+IMG0001254.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001254.jpg,0,FracAtlas/images/Non_fractured/IMG0001254.jpg,0,1,0.9982626,False Positive
+IMG0000948.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000948.jpg,0,FracAtlas/images/Non_fractured/IMG0000948.jpg,0,0,9.8288445e-05,Correct
+IMG0002658.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002658.jpg,0,FracAtlas/images/Non_fractured/IMG0002658.jpg,0,0,0.00015588512,Correct
+IMG0003849.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003849.jpg,0,FracAtlas/images/Non_fractured/IMG0003849.jpg,0,0,0.0031983624,Correct
+IMG0002527.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002527.jpg,1,FracAtlas/images/Fractured/IMG0002527.jpg,1,1,0.9999914,Correct
+IMG0000950.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000950.jpg,0,FracAtlas/images/Non_fractured/IMG0000950.jpg,0,0,0.0013193601,Correct
+IMG0000491.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000491.jpg,0,FracAtlas/images/Non_fractured/IMG0000491.jpg,0,0,0.012939996,Correct
+IMG0000276.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000276.jpg,0,FracAtlas/images/Non_fractured/IMG0000276.jpg,0,0,0.0012962075,Correct
+IMG0002424.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002424.jpg,1,FracAtlas/images/Fractured/IMG0002424.jpg,1,0,0.00056825543,False Negative
+IMG0002384.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002384.jpg,1,FracAtlas/images/Fractured/IMG0002384.jpg,1,1,0.9999914,Correct
+IMG0004302.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004302.jpg,0,FracAtlas/images/Non_fractured/IMG0004302.jpg,0,0,0.0006229711,Correct
+IMG0002456.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002456.jpg,1,FracAtlas/images/Fractured/IMG0002456.jpg,1,1,0.9854043,Correct
+IMG0002219.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002219.jpg,0,FracAtlas/images/Non_fractured/IMG0002219.jpg,0,1,0.9946397,False Positive
+IMG0002242.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002242.jpg,0,FracAtlas/images/Non_fractured/IMG0002242.jpg,0,1,0.6264169,False Positive
+IMG0003293.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003293.jpg,1,FracAtlas/images/Fractured/IMG0003293.jpg,1,1,0.5078813,Correct
+IMG0000500.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000500.jpg,0,FracAtlas/images/Non_fractured/IMG0000500.jpg,0,0,0.001986942,Correct
+IMG0003556.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003556.jpg,0,FracAtlas/images/Non_fractured/IMG0003556.jpg,0,0,0.00439902,Correct
+IMG0000319.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000319.jpg,1,FracAtlas/images/Fractured/IMG0000319.jpg,1,0,0.022496518,False Negative
+IMG0003998.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003998.jpg,0,FracAtlas/images/Non_fractured/IMG0003998.jpg,0,0,0.0020109382,Correct
+IMG0002699.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002699.jpg,0,FracAtlas/images/Non_fractured/IMG0002699.jpg,0,0,0.0004276557,Correct
+IMG0000842.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000842.jpg,0,FracAtlas/images/Non_fractured/IMG0000842.jpg,0,0,0.0015292583,Correct
+IMG0001431.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001431.jpg,0,FracAtlas/images/Non_fractured/IMG0001431.jpg,0,0,0.0008971163,Correct
+IMG0003453.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003453.jpg,0,FracAtlas/images/Non_fractured/IMG0003453.jpg,0,0,0.008684516,Correct
+IMG0001552.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001552.jpg,0,FracAtlas/images/Non_fractured/IMG0001552.jpg,0,0,0.0035365515,Correct
+IMG0000711.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000711.jpg,0,FracAtlas/images/Non_fractured/IMG0000711.jpg,0,0,0.001658287,Correct
+IMG0000987.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000987.jpg,0,FracAtlas/images/Non_fractured/IMG0000987.jpg,0,0,0.00029593936,Correct
+IMG0003417.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003417.jpg,0,FracAtlas/images/Non_fractured/IMG0003417.jpg,0,0,0.0043904586,Correct
+IMG0002331.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002331.jpg,1,FracAtlas/images/Fractured/IMG0002331.jpg,1,1,0.9999423,Correct
+IMG0000040.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000040.jpg,0,FracAtlas/images/Non_fractured/IMG0000040.jpg,0,0,0.047005028,Correct
+IMG0000139.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000139.jpg,0,FracAtlas/images/Non_fractured/IMG0000139.jpg,0,0,0.0019620992,Correct
+IMG0001512.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001512.jpg,0,FracAtlas/images/Non_fractured/IMG0001512.jpg,0,0,0.00054633326,Correct
+IMG0002088.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002088.jpg,0,FracAtlas/images/Non_fractured/IMG0002088.jpg,0,0,2.0682315e-05,Correct
+IMG0000674.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000674.jpg,0,FracAtlas/images/Non_fractured/IMG0000674.jpg,0,0,0.0028841125,Correct
+IMG0003586.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003586.jpg,1,FracAtlas/images/Fractured/IMG0003586.jpg,1,0,0.09644282,False Negative
+IMG0002492.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002492.jpg,1,FracAtlas/images/Fractured/IMG0002492.jpg,1,1,0.58985406,Correct
+IMG0002264.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002264.jpg,0,FracAtlas/images/Non_fractured/IMG0002264.jpg,0,0,0.00034705998,Correct
+IMG0002438.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002438.jpg,1,FracAtlas/images/Fractured/IMG0002438.jpg,1,0,0.00024446507,False Negative
+IMG0000945.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000945.jpg,0,FracAtlas/images/Non_fractured/IMG0000945.jpg,0,0,0.0030018731,Correct
+IMG0001222.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001222.jpg,0,FracAtlas/images/Non_fractured/IMG0001222.jpg,0,0,0.0006672013,Correct
+IMG0003526.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003526.jpg,0,FracAtlas/images/Non_fractured/IMG0003526.jpg,0,0,0.05309493,Correct
+IMG0001646.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001646.jpg,0,FracAtlas/images/Non_fractured/IMG0001646.jpg,0,0,0.0014036349,Correct
+IMG0003645.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003645.jpg,0,FracAtlas/images/Non_fractured/IMG0003645.jpg,0,0,0.43204936,Correct
+IMG0001607.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001607.jpg,0,FracAtlas/images/Non_fractured/IMG0001607.jpg,0,0,0.02018043,Correct
+IMG0003855.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003855.jpg,0,FracAtlas/images/Non_fractured/IMG0003855.jpg,0,0,0.0013753308,Correct
+IMG0002307.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002307.jpg,1,FracAtlas/images/Fractured/IMG0002307.jpg,1,0,0.00047191422,False Negative
+IMG0003482.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003482.jpg,0,FracAtlas/images/Non_fractured/IMG0003482.jpg,0,0,0.013713269,Correct
+IMG0002723.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002723.jpg,0,FracAtlas/images/Non_fractured/IMG0002723.jpg,0,0,0.00054895185,Correct
+IMG0001270.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001270.jpg,0,FracAtlas/images/Non_fractured/IMG0001270.jpg,0,0,0.004450177,Correct
+IMG0003222.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003222.jpg,0,FracAtlas/images/Non_fractured/IMG0003222.jpg,0,0,0.0005343604,Correct
+IMG0000606.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000606.jpg,0,FracAtlas/images/Non_fractured/IMG0000606.jpg,0,0,0.10868017,Correct
+IMG0000363.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000363.jpg,0,FracAtlas/images/Non_fractured/IMG0000363.jpg,0,0,0.00056277635,Correct
+IMG0000577.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000577.jpg,0,FracAtlas/images/Non_fractured/IMG0000577.jpg,0,0,0.027837401,Correct
+IMG0003460.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003460.jpg,0,FracAtlas/images/Non_fractured/IMG0003460.jpg,0,0,0.00083927036,Correct
+IMG0000757.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000757.jpg,0,FracAtlas/images/Non_fractured/IMG0000757.jpg,0,0,0.0009569365,Correct
+IMG0002644.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002644.jpg,0,FracAtlas/images/Non_fractured/IMG0002644.jpg,0,0,0.00044700663,Correct
+IMG0000155.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000155.jpg,1,FracAtlas/images/Fractured/IMG0000155.jpg,1,1,0.7622609,Correct
+IMG0002650.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002650.jpg,1,FracAtlas/images/Fractured/IMG0002650.jpg,1,0,0.009561738,False Negative
+IMG0002300.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002300.jpg,1,FracAtlas/images/Fractured/IMG0002300.jpg,1,1,0.999647,Correct
+IMG0002230.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002230.jpg,0,FracAtlas/images/Non_fractured/IMG0002230.jpg,0,0,0.00044097097,Correct
+IMG0002244.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002244.jpg,0,FracAtlas/images/Non_fractured/IMG0002244.jpg,0,0,0.00023670634,Correct
+IMG0001838.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001838.jpg,0,FracAtlas/images/Non_fractured/IMG0001838.jpg,0,0,0.0009624235,Correct
+IMG0002795.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002795.jpg,0,FracAtlas/images/Non_fractured/IMG0002795.jpg,0,0,0.009035423,Correct
+IMG0002150.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002150.jpg,0,FracAtlas/images/Non_fractured/IMG0002150.jpg,0,0,0.028949592,Correct
+IMG0003731.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003731.jpg,0,FracAtlas/images/Non_fractured/IMG0003731.jpg,0,0,0.0006030998,Correct
+IMG0003596.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003596.jpg,0,FracAtlas/images/Non_fractured/IMG0003596.jpg,0,0,0.0035798668,Correct
+IMG0002798.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002798.jpg,0,FracAtlas/images/Non_fractured/IMG0002798.jpg,0,0,0.002777325,Correct
+IMG0003492.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003492.jpg,0,FracAtlas/images/Non_fractured/IMG0003492.jpg,0,0,0.3225986,Correct
+IMG0001255.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001255.jpg,0,FracAtlas/images/Non_fractured/IMG0001255.jpg,0,0,0.00020252704,Correct
+IMG0001126.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001126.jpg,0,FracAtlas/images/Non_fractured/IMG0001126.jpg,0,0,0.0021312025,Correct
+IMG0001028.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001028.jpg,0,FracAtlas/images/Non_fractured/IMG0001028.jpg,0,0,0.006150826,Correct
+IMG0003342.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003342.jpg,1,FracAtlas/images/Fractured/IMG0003342.jpg,1,1,0.9978078,Correct
+IMG0003238.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003238.jpg,0,FracAtlas/images/Non_fractured/IMG0003238.jpg,0,0,0.0013285227,Correct
+IMG0002546.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002546.jpg,1,FracAtlas/images/Fractured/IMG0002546.jpg,1,0,0.034500234,False Negative
+IMG0003900.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003900.jpg,0,FracAtlas/images/Non_fractured/IMG0003900.jpg,0,0,0.00021846524,Correct
+IMG0000118.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000118.jpg,0,FracAtlas/images/Non_fractured/IMG0000118.jpg,0,0,0.0026381852,Correct
+IMG0000710.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000710.jpg,0,FracAtlas/images/Non_fractured/IMG0000710.jpg,0,0,0.020864515,Correct
+IMG0001613.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001613.jpg,0,FracAtlas/images/Non_fractured/IMG0001613.jpg,0,0,0.0018185828,Correct
+IMG0001438.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001438.jpg,0,FracAtlas/images/Non_fractured/IMG0001438.jpg,0,0,0.0013239197,Correct
+IMG0001479.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001479.jpg,0,FracAtlas/images/Non_fractured/IMG0001479.jpg,0,0,0.0011840126,Correct
+IMG0002662.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002662.jpg,0,FracAtlas/images/Non_fractured/IMG0002662.jpg,0,0,5.919968e-05,Correct
+IMG0002167.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002167.jpg,0,FracAtlas/images/Non_fractured/IMG0002167.jpg,0,0,0.010644173,Correct
+IMG0000928.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000928.jpg,0,FracAtlas/images/Non_fractured/IMG0000928.jpg,0,0,0.0003488465,Correct
+IMG0001521.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001521.jpg,0,FracAtlas/images/Non_fractured/IMG0001521.jpg,0,0,0.40015444,Correct
+IMG0001032.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001032.jpg,0,FracAtlas/images/Non_fractured/IMG0001032.jpg,0,0,0.013870274,Correct
+IMG0000521.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000521.jpg,0,FracAtlas/images/Non_fractured/IMG0000521.jpg,0,0,0.0008193135,Correct
+IMG0003631.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003631.jpg,0,FracAtlas/images/Non_fractured/IMG0003631.jpg,0,0,0.005609307,Correct
+IMG0001114.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001114.jpg,0,FracAtlas/images/Non_fractured/IMG0001114.jpg,0,0,0.0017669214,Correct
+IMG0002513.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002513.jpg,1,FracAtlas/images/Fractured/IMG0002513.jpg,1,1,0.99992776,Correct
+IMG0002465.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002465.jpg,1,FracAtlas/images/Fractured/IMG0002465.jpg,1,0,0.008320557,False Negative
+IMG0001692.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001692.jpg,0,FracAtlas/images/Non_fractured/IMG0001692.jpg,0,0,0.0031293123,Correct
+IMG0000402.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000402.jpg,0,FracAtlas/images/Non_fractured/IMG0000402.jpg,0,0,0.00823805,Correct
+IMG0001844.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001844.jpg,0,FracAtlas/images/Non_fractured/IMG0001844.jpg,0,0,0.06177832,Correct
+IMG0003358.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003358.jpg,0,FracAtlas/images/Non_fractured/IMG0003358.jpg,0,0,0.0025127742,Correct
+IMG0001528.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001528.jpg,0,FracAtlas/images/Non_fractured/IMG0001528.jpg,0,0,0.05834361,Correct
+IMG0003610.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003610.jpg,0,FracAtlas/images/Non_fractured/IMG0003610.jpg,0,0,4.8992762e-05,Correct
+IMG0002671.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002671.jpg,0,FracAtlas/images/Non_fractured/IMG0002671.jpg,0,0,0.0035287868,Correct
+IMG0002436.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002436.jpg,1,FracAtlas/images/Fractured/IMG0002436.jpg,1,0,0.0061410572,False Negative
+IMG0002408.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002408.jpg,1,FracAtlas/images/Fractured/IMG0002408.jpg,1,1,0.9380564,Correct
+IMG0003261.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003261.jpg,0,FracAtlas/images/Non_fractured/IMG0003261.jpg,0,0,0.005696706,Correct
+IMG0001357.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001357.jpg,0,FracAtlas/images/Non_fractured/IMG0001357.jpg,0,0,0.0038793415,Correct
+IMG0000247.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000247.jpg,0,FracAtlas/images/Non_fractured/IMG0000247.jpg,0,0,0.02551448,Correct
+IMG0003168.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003168.jpg,0,FracAtlas/images/Non_fractured/IMG0003168.jpg,0,0,0.00016143649,Correct
+IMG0003139.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003139.jpg,0,FracAtlas/images/Non_fractured/IMG0003139.jpg,0,0,0.0003692475,Correct
+IMG0003494.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003494.jpg,0,FracAtlas/images/Non_fractured/IMG0003494.jpg,0,0,0.0014148261,Correct
+IMG0000515.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000515.jpg,0,FracAtlas/images/Non_fractured/IMG0000515.jpg,0,0,0.011073867,Correct
+IMG0002937.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002937.jpg,0,FracAtlas/images/Non_fractured/IMG0002937.jpg,0,0,0.19127955,Correct
+IMG0001825.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001825.jpg,0,FracAtlas/images/Non_fractured/IMG0001825.jpg,0,0,0.0020468729,Correct
+IMG0001307.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001307.jpg,0,FracAtlas/images/Non_fractured/IMG0001307.jpg,0,0,0.0008336977,Correct
+IMG0003521.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003521.jpg,0,FracAtlas/images/Non_fractured/IMG0003521.jpg,0,0,0.0032110403,Correct
+IMG0003459.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003459.jpg,1,FracAtlas/images/Fractured/IMG0003459.jpg,1,1,0.5302186,Correct
+IMG0003135.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003135.jpg,0,FracAtlas/images/Non_fractured/IMG0003135.jpg,0,0,0.090101756,Correct
+IMG0003613.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003613.jpg,0,FracAtlas/images/Non_fractured/IMG0003613.jpg,0,0,0.001345818,Correct
+IMG0001610.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001610.jpg,0,FracAtlas/images/Non_fractured/IMG0001610.jpg,0,0,0.004577096,Correct
+IMG0003546.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003546.jpg,0,FracAtlas/images/Non_fractured/IMG0003546.jpg,0,0,0.00238128,Correct
+IMG0003440.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003440.jpg,0,FracAtlas/images/Non_fractured/IMG0003440.jpg,0,0,0.0005441235,Correct
+IMG0002576.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002576.jpg,1,FracAtlas/images/Fractured/IMG0002576.jpg,1,1,0.9999734,Correct
+IMG0000244.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000244.jpg,0,FracAtlas/images/Non_fractured/IMG0000244.jpg,0,0,0.0004146,Correct
+IMG0001002.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001002.jpg,0,FracAtlas/images/Non_fractured/IMG0001002.jpg,0,1,0.9982158,False Positive
+IMG0002801.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002801.jpg,0,FracAtlas/images/Non_fractured/IMG0002801.jpg,0,0,0.00042181893,Correct
+IMG0001638.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001638.jpg,0,FracAtlas/images/Non_fractured/IMG0001638.jpg,0,0,0.0005953151,Correct
+IMG0001234.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001234.jpg,0,FracAtlas/images/Non_fractured/IMG0001234.jpg,0,0,0.031314667,Correct
+IMG0003207.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003207.jpg,0,FracAtlas/images/Non_fractured/IMG0003207.jpg,0,0,0.017983017,Correct
+IMG0001760.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001760.jpg,1,FracAtlas/images/Fractured/IMG0001760.jpg,1,0,0.113760225,False Negative
+IMG0000505.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000505.jpg,0,FracAtlas/images/Non_fractured/IMG0000505.jpg,0,0,0.0220986,Correct
+IMG0002841.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002841.jpg,0,FracAtlas/images/Non_fractured/IMG0002841.jpg,0,0,0.0010181925,Correct
+IMG0000561.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000561.jpg,0,FracAtlas/images/Non_fractured/IMG0000561.jpg,0,0,0.00045256325,Correct
+IMG0001242.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001242.jpg,0,FracAtlas/images/Non_fractured/IMG0001242.jpg,0,0,0.0012445541,Correct
+IMG0003434.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003434.jpg,0,FracAtlas/images/Non_fractured/IMG0003434.jpg,0,0,0.030339723,Correct
+IMG0003879.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003879.jpg,0,FracAtlas/images/Non_fractured/IMG0003879.jpg,0,0,0.0021789952,Correct
+IMG0002005.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002005.jpg,0,FracAtlas/images/Non_fractured/IMG0002005.jpg,0,0,0.00032911787,Correct
+IMG0000038.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000038.jpg,0,FracAtlas/images/Non_fractured/IMG0000038.jpg,0,0,0.0006767681,Correct
+IMG0003805.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003805.jpg,0,FracAtlas/images/Non_fractured/IMG0003805.jpg,0,0,0.033320464,Correct
+IMG0003683.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003683.jpg,0,FracAtlas/images/Non_fractured/IMG0003683.jpg,0,0,0.008821717,Correct
+IMG0000520.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000520.jpg,0,FracAtlas/images/Non_fractured/IMG0000520.jpg,0,0,0.0028298763,Correct
+IMG0003020.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003020.jpg,1,FracAtlas/images/Fractured/IMG0003020.jpg,1,1,0.9999782,Correct
+IMG0001066.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001066.jpg,0,FracAtlas/images/Non_fractured/IMG0001066.jpg,0,0,0.013172595,Correct
+IMG0001215.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001215.jpg,0,FracAtlas/images/Non_fractured/IMG0001215.jpg,0,0,0.00097106525,Correct
+IMG0003397.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003397.jpg,1,FracAtlas/images/Fractured/IMG0003397.jpg,1,1,0.9446545,Correct
+IMG0003709.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003709.jpg,0,FracAtlas/images/Non_fractured/IMG0003709.jpg,0,0,0.004964452,Correct
+IMG0003364.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003364.jpg,0,FracAtlas/images/Non_fractured/IMG0003364.jpg,0,0,0.0012906219,Correct
+IMG0001785.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001785.jpg,0,FracAtlas/images/Non_fractured/IMG0001785.jpg,0,0,0.0009035949,Correct
+IMG0003983.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003983.jpg,0,FracAtlas/images/Non_fractured/IMG0003983.jpg,0,0,0.000119875906,Correct
+IMG0001231.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001231.jpg,0,FracAtlas/images/Non_fractured/IMG0001231.jpg,0,0,0.0010796429,Correct
+IMG0000391.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000391.jpg,0,FracAtlas/images/Non_fractured/IMG0000391.jpg,0,0,0.0014568189,Correct
+IMG0000752.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000752.jpg,0,FracAtlas/images/Non_fractured/IMG0000752.jpg,0,0,0.0010145922,Correct
+IMG0001092.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001092.jpg,0,FracAtlas/images/Non_fractured/IMG0001092.jpg,0,0,0.0021822534,Correct
+IMG0000782.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000782.jpg,0,FracAtlas/images/Non_fractured/IMG0000782.jpg,0,0,0.0009241856,Correct
+IMG0001073.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001073.jpg,1,FracAtlas/images/Fractured/IMG0001073.jpg,1,1,0.5162296,Correct
+IMG0002115.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002115.jpg,0,FracAtlas/images/Non_fractured/IMG0002115.jpg,0,0,0.0023405724,Correct
+IMG0002318.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002318.jpg,1,FracAtlas/images/Fractured/IMG0002318.jpg,1,1,0.98958814,Correct
+IMG0004256.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004256.jpg,0,FracAtlas/images/Non_fractured/IMG0004256.jpg,0,0,3.287296e-05,Correct
+IMG0004285.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004285.jpg,0,FracAtlas/images/Non_fractured/IMG0004285.jpg,0,0,0.0007474843,Correct
+IMG0003351.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003351.jpg,0,FracAtlas/images/Non_fractured/IMG0003351.jpg,0,0,0.008581233,Correct
+IMG0000148.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000148.jpg,0,FracAtlas/images/Non_fractured/IMG0000148.jpg,0,1,0.9940941,False Positive
+IMG0001097.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001097.jpg,0,FracAtlas/images/Non_fractured/IMG0001097.jpg,0,0,0.0012599127,Correct
+IMG0002744.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002744.jpg,0,FracAtlas/images/Non_fractured/IMG0002744.jpg,0,0,8.869924e-06,Correct
+IMG0001243.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001243.jpg,0,FracAtlas/images/Non_fractured/IMG0001243.jpg,0,0,0.00042588782,Correct
+IMG0002376.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002376.jpg,1,FracAtlas/images/Fractured/IMG0002376.jpg,1,1,0.9991479,Correct
+IMG0003457.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003457.jpg,0,FracAtlas/images/Non_fractured/IMG0003457.jpg,0,0,0.012545583,Correct
+IMG0000360.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000360.jpg,0,FracAtlas/images/Non_fractured/IMG0000360.jpg,0,0,0.000303374,Correct
+IMG0002992.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002992.jpg,0,FracAtlas/images/Non_fractured/IMG0002992.jpg,0,0,0.00038147406,Correct
+IMG0000422.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000422.jpg,0,FracAtlas/images/Non_fractured/IMG0000422.jpg,0,0,5.2400268e-05,Correct
+IMG0001208.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001208.jpg,0,FracAtlas/images/Non_fractured/IMG0001208.jpg,0,0,7.857595e-05,Correct
+IMG0000221.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000221.jpg,0,FracAtlas/images/Non_fractured/IMG0000221.jpg,0,0,0.003596346,Correct
+IMG0003306.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003306.jpg,0,FracAtlas/images/Non_fractured/IMG0003306.jpg,0,0,0.00054655515,Correct
+IMG0002848.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002848.jpg,1,FracAtlas/images/Fractured/IMG0002848.jpg,1,1,0.9992619,Correct
+IMG0002601.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002601.jpg,1,FracAtlas/images/Fractured/IMG0002601.jpg,1,1,0.9975592,Correct
+IMG0003458.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003458.jpg,1,FracAtlas/images/Fractured/IMG0003458.jpg,1,0,0.051281866,False Negative
+IMG0001781.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001781.jpg,1,FracAtlas/images/Fractured/IMG0001781.jpg,1,1,0.987653,Correct
+IMG0000130.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000130.jpg,0,FracAtlas/images/Non_fractured/IMG0000130.jpg,0,0,0.00037967347,Correct
+IMG0003326.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003326.jpg,0,FracAtlas/images/Non_fractured/IMG0003326.jpg,0,0,0.039324477,Correct
+IMG0003134.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003134.jpg,0,FracAtlas/images/Non_fractured/IMG0003134.jpg,0,0,0.22526504,Correct
+IMG0002942.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002942.jpg,0,FracAtlas/images/Non_fractured/IMG0002942.jpg,0,0,0.009153092,Correct
+IMG0001572.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001572.jpg,1,FracAtlas/images/Fractured/IMG0001572.jpg,1,1,0.9996464,Correct
+IMG0000225.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000225.jpg,0,FracAtlas/images/Non_fractured/IMG0000225.jpg,0,0,0.0033662207,Correct
+IMG0002326.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002326.jpg,1,FracAtlas/images/Fractured/IMG0002326.jpg,1,1,0.83410144,Correct
+IMG0000122.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000122.jpg,0,FracAtlas/images/Non_fractured/IMG0000122.jpg,0,0,0.0052638697,Correct
+IMG0000396.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000396.jpg,0,FracAtlas/images/Non_fractured/IMG0000396.jpg,0,0,0.0005331981,Correct
+IMG0000904.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000904.jpg,0,FracAtlas/images/Non_fractured/IMG0000904.jpg,0,0,0.30281934,Correct
+IMG0001654.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001654.jpg,0,FracAtlas/images/Non_fractured/IMG0001654.jpg,0,0,0.00018106643,Correct
+IMG0003706.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003706.jpg,0,FracAtlas/images/Non_fractured/IMG0003706.jpg,0,1,0.9999087,False Positive
+IMG0002705.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002705.jpg,1,FracAtlas/images/Fractured/IMG0002705.jpg,1,0,0.00048173353,False Negative
+IMG0000944.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000944.jpg,0,FracAtlas/images/Non_fractured/IMG0000944.jpg,0,0,0.009035834,Correct
+IMG0004174.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004174.jpg,0,FracAtlas/images/Non_fractured/IMG0004174.jpg,0,1,0.9999852,False Positive
+IMG0002639.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002639.jpg,0,FracAtlas/images/Non_fractured/IMG0002639.jpg,0,0,4.7661004e-05,Correct
+IMG0001146.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001146.jpg,0,FracAtlas/images/Non_fractured/IMG0001146.jpg,0,0,0.00065750576,Correct
+IMG0001843.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001843.jpg,0,FracAtlas/images/Non_fractured/IMG0001843.jpg,0,0,0.0012581331,Correct
+IMG0002472.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002472.jpg,1,FracAtlas/images/Fractured/IMG0002472.jpg,1,1,0.99998033,Correct
+IMG0000081.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000081.jpg,0,FracAtlas/images/Non_fractured/IMG0000081.jpg,0,1,0.99984944,False Positive
+IMG0001452.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001452.jpg,0,FracAtlas/images/Non_fractured/IMG0001452.jpg,0,0,0.0003171947,Correct
+IMG0001140.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001140.jpg,0,FracAtlas/images/Non_fractured/IMG0001140.jpg,0,0,0.0012147329,Correct
+IMG0001481.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001481.jpg,0,FracAtlas/images/Non_fractured/IMG0001481.jpg,0,0,0.0015817147,Correct
+IMG0000696.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000696.jpg,0,FracAtlas/images/Non_fractured/IMG0000696.jpg,0,0,0.009479469,Correct
+IMG0000125.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000125.jpg,0,FracAtlas/images/Non_fractured/IMG0000125.jpg,0,0,0.003905525,Correct
+IMG0000426.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000426.jpg,0,FracAtlas/images/Non_fractured/IMG0000426.jpg,0,0,0.00071937765,Correct
+IMG0003021.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003021.jpg,1,FracAtlas/images/Fractured/IMG0003021.jpg,1,1,0.9967552,Correct
+IMG0000168.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000168.jpg,0,FracAtlas/images/Non_fractured/IMG0000168.jpg,0,0,0.00094782544,Correct
+IMG0002055.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002055.jpg,0,FracAtlas/images/Non_fractured/IMG0002055.jpg,0,0,0.0027375747,Correct
+IMG0003441.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003441.jpg,0,FracAtlas/images/Non_fractured/IMG0003441.jpg,0,0,0.00040295723,Correct
+IMG0001340.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001340.jpg,0,FracAtlas/images/Non_fractured/IMG0001340.jpg,0,0,0.0035907486,Correct
+IMG0000964.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000964.jpg,0,FracAtlas/images/Non_fractured/IMG0000964.jpg,0,0,0.0007831205,Correct
+IMG0000691.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000691.jpg,0,FracAtlas/images/Non_fractured/IMG0000691.jpg,0,0,0.01986583,Correct
+IMG0003472.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003472.jpg,0,FracAtlas/images/Non_fractured/IMG0003472.jpg,0,0,0.0011077115,Correct
+IMG0003045.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003045.jpg,0,FracAtlas/images/Non_fractured/IMG0003045.jpg,0,0,0.0016160453,Correct
+IMG0003505.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003505.jpg,0,FracAtlas/images/Non_fractured/IMG0003505.jpg,0,0,0.0031091874,Correct
+IMG0002441.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002441.jpg,1,FracAtlas/images/Fractured/IMG0002441.jpg,1,1,0.7261373,Correct
+IMG0001425.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001425.jpg,0,FracAtlas/images/Non_fractured/IMG0001425.jpg,0,0,0.004949404,Correct
+IMG0003532.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003532.jpg,0,FracAtlas/images/Non_fractured/IMG0003532.jpg,0,0,0.4265396,Correct
+IMG0003504.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003504.jpg,0,FracAtlas/images/Non_fractured/IMG0003504.jpg,0,0,0.14502083,Correct
+IMG0001230.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001230.jpg,0,FracAtlas/images/Non_fractured/IMG0001230.jpg,0,0,0.0017698371,Correct
+IMG0002256.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002256.jpg,0,FracAtlas/images/Non_fractured/IMG0002256.jpg,0,0,0.00047382046,Correct
+IMG0002186.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002186.jpg,0,FracAtlas/images/Non_fractured/IMG0002186.jpg,0,1,0.64619964,False Positive
+IMG0000269.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000269.jpg,0,FracAtlas/images/Non_fractured/IMG0000269.jpg,0,0,0.0014827307,Correct
+IMG0001902.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001902.jpg,0,FracAtlas/images/Non_fractured/IMG0001902.jpg,0,0,0.030353231,Correct
+IMG0002238.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002238.jpg,0,FracAtlas/images/Non_fractured/IMG0002238.jpg,0,0,0.0014445502,Correct
+IMG0003980.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003980.jpg,0,FracAtlas/images/Non_fractured/IMG0003980.jpg,0,0,0.002341266,Correct
+IMG0002359.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002359.jpg,1,FracAtlas/images/Fractured/IMG0002359.jpg,1,1,0.9671455,Correct
+IMG0001953.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001953.jpg,0,FracAtlas/images/Non_fractured/IMG0001953.jpg,0,0,0.06445024,Correct
+IMG0003442.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003442.jpg,0,FracAtlas/images/Non_fractured/IMG0003442.jpg,0,0,0.0064382795,Correct
+IMG0003745.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003745.jpg,0,FracAtlas/images/Non_fractured/IMG0003745.jpg,0,0,0.0005643349,Correct
+IMG0001801.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001801.jpg,0,FracAtlas/images/Non_fractured/IMG0001801.jpg,0,0,0.004731577,Correct
+IMG0001679.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001679.jpg,0,FracAtlas/images/Non_fractured/IMG0001679.jpg,0,0,0.0012868801,Correct
+IMG0002162.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002162.jpg,0,FracAtlas/images/Non_fractured/IMG0002162.jpg,0,0,0.0012034612,Correct
+IMG0003092.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003092.jpg,0,FracAtlas/images/Non_fractured/IMG0003092.jpg,0,0,0.0018797964,Correct
+IMG0002207.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002207.jpg,0,FracAtlas/images/Non_fractured/IMG0002207.jpg,0,0,0.44390523,Correct
+IMG0002320.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002320.jpg,1,FracAtlas/images/Fractured/IMG0002320.jpg,1,0,0.02860781,False Negative
+IMG0001672.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001672.jpg,0,FracAtlas/images/Non_fractured/IMG0001672.jpg,0,0,0.0022202793,Correct
+IMG0000009.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000009.jpg,0,FracAtlas/images/Non_fractured/IMG0000009.jpg,0,0,0.004241488,Correct
+IMG0002508.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002508.jpg,1,FracAtlas/images/Fractured/IMG0002508.jpg,1,1,0.9495261,Correct
+IMG0000548.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000548.jpg,0,FracAtlas/images/Non_fractured/IMG0000548.jpg,0,0,0.011370455,Correct
+IMG0000832.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000832.jpg,0,FracAtlas/images/Non_fractured/IMG0000832.jpg,0,0,0.0036278148,Correct
+IMG0000029.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000029.jpg,0,FracAtlas/images/Non_fractured/IMG0000029.jpg,0,0,0.0017032699,Correct
+IMG0001920.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001920.jpg,0,FracAtlas/images/Non_fractured/IMG0001920.jpg,0,0,0.001179315,Correct
+IMG0002344.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002344.jpg,1,FracAtlas/images/Fractured/IMG0002344.jpg,1,1,0.99499124,Correct
+IMG0001705.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001705.jpg,0,FracAtlas/images/Non_fractured/IMG0001705.jpg,0,0,0.27211785,Correct
+IMG0002486.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002486.jpg,1,FracAtlas/images/Fractured/IMG0002486.jpg,1,1,0.8125566,Correct
+IMG0000019.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000019.jpg,1,FracAtlas/images/Fractured/IMG0000019.jpg,1,1,0.96367645,Correct
+IMG0002348.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002348.jpg,1,FracAtlas/images/Fractured/IMG0002348.jpg,1,0,0.00078754174,False Negative
+IMG0003755.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003755.jpg,0,FracAtlas/images/Non_fractured/IMG0003755.jpg,0,0,0.11118718,Correct
+IMG0000061.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000061.jpg,0,FracAtlas/images/Non_fractured/IMG0000061.jpg,0,0,0.00032538807,Correct
+IMG0002105.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002105.jpg,1,FracAtlas/images/Fractured/IMG0002105.jpg,1,0,0.0017742816,False Negative
+IMG0000167.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000167.jpg,0,FracAtlas/images/Non_fractured/IMG0000167.jpg,0,0,0.006305452,Correct
+IMG0003391.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003391.jpg,0,FracAtlas/images/Non_fractured/IMG0003391.jpg,0,1,0.94532406,False Positive
+IMG0000266.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000266.jpg,0,FracAtlas/images/Non_fractured/IMG0000266.jpg,0,0,0.0005284945,Correct
+IMG0004310.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004310.jpg,0,FracAtlas/images/Non_fractured/IMG0004310.jpg,0,0,0.0025451824,Correct
+IMG0001651.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001651.jpg,0,FracAtlas/images/Non_fractured/IMG0001651.jpg,0,0,0.00058672874,Correct
+IMG0000538.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000538.jpg,0,FracAtlas/images/Non_fractured/IMG0000538.jpg,0,0,0.022461366,Correct
+IMG0001984.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001984.jpg,0,FracAtlas/images/Non_fractured/IMG0001984.jpg,0,0,0.00010282249,Correct
+IMG0002716.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002716.jpg,0,FracAtlas/images/Non_fractured/IMG0002716.jpg,0,0,0.26167616,Correct
+IMG0004044.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004044.jpg,1,FracAtlas/images/Fractured/IMG0004044.jpg,1,1,0.99826884,Correct
+IMG0004279.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004279.jpg,0,FracAtlas/images/Non_fractured/IMG0004279.jpg,0,0,0.12723322,Correct
+IMG0001040.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001040.jpg,0,FracAtlas/images/Non_fractured/IMG0001040.jpg,0,0,0.22620004,Correct
+IMG0001933.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001933.jpg,1,FracAtlas/images/Fractured/IMG0001933.jpg,1,0,0.0104142,False Negative
+IMG0001800.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001800.jpg,0,FracAtlas/images/Non_fractured/IMG0001800.jpg,0,0,7.825e-05,Correct
+IMG0003281.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003281.jpg,0,FracAtlas/images/Non_fractured/IMG0003281.jpg,0,0,0.006164822,Correct
+IMG0001071.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001071.jpg,0,FracAtlas/images/Non_fractured/IMG0001071.jpg,0,0,0.009648849,Correct
+IMG0000587.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000587.jpg,0,FracAtlas/images/Non_fractured/IMG0000587.jpg,0,0,0.0052180663,Correct
+IMG0002174.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002174.jpg,0,FracAtlas/images/Non_fractured/IMG0002174.jpg,0,0,0.007361277,Correct
+IMG0000141.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000141.jpg,0,FracAtlas/images/Non_fractured/IMG0000141.jpg,0,0,0.00042948924,Correct
+IMG0001648.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001648.jpg,0,FracAtlas/images/Non_fractured/IMG0001648.jpg,0,0,0.0038802312,Correct
+IMG0003674.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003674.jpg,0,FracAtlas/images/Non_fractured/IMG0003674.jpg,0,0,0.0015866932,Correct
+IMG0001614.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001614.jpg,0,FracAtlas/images/Non_fractured/IMG0001614.jpg,0,0,0.00026442864,Correct
+IMG0000791.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000791.jpg,0,FracAtlas/images/Non_fractured/IMG0000791.jpg,0,0,0.00614393,Correct
+IMG0002948.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002948.jpg,0,FracAtlas/images/Non_fractured/IMG0002948.jpg,0,0,0.16603753,Correct
+IMG0001750.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001750.jpg,0,FracAtlas/images/Non_fractured/IMG0001750.jpg,0,0,0.00086812116,Correct
+IMG0002217.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002217.jpg,0,FracAtlas/images/Non_fractured/IMG0002217.jpg,0,0,0.07199714,Correct
+IMG0000042.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000042.jpg,0,FracAtlas/images/Non_fractured/IMG0000042.jpg,0,0,0.00024559884,Correct
+IMG0004260.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004260.jpg,0,FracAtlas/images/Non_fractured/IMG0004260.jpg,0,0,0.0014808563,Correct
+IMG0002437.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002437.jpg,1,FracAtlas/images/Fractured/IMG0002437.jpg,1,0,0.00021058087,False Negative
+IMG0002410.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002410.jpg,1,FracAtlas/images/Fractured/IMG0002410.jpg,1,1,0.99972945,Correct
+IMG0003934.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003934.jpg,0,FracAtlas/images/Non_fractured/IMG0003934.jpg,0,0,0.015015467,Correct
+IMG0000718.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000718.jpg,0,FracAtlas/images/Non_fractured/IMG0000718.jpg,0,1,0.58899903,False Positive
+IMG0003205.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003205.jpg,0,FracAtlas/images/Non_fractured/IMG0003205.jpg,0,0,0.0009293336,Correct
+IMG0002713.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002713.jpg,0,FracAtlas/images/Non_fractured/IMG0002713.jpg,0,0,0.0005049223,Correct
+IMG0003544.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003544.jpg,0,FracAtlas/images/Non_fractured/IMG0003544.jpg,0,0,0.0008231307,Correct
+IMG0002352.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002352.jpg,1,FracAtlas/images/Fractured/IMG0002352.jpg,1,1,0.99939036,Correct
+IMG0002470.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002470.jpg,1,FracAtlas/images/Fractured/IMG0002470.jpg,1,1,0.99823976,Correct
+IMG0003789.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003789.jpg,0,FracAtlas/images/Non_fractured/IMG0003789.jpg,0,1,0.98807526,False Positive
+IMG0001756.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001756.jpg,0,FracAtlas/images/Non_fractured/IMG0001756.jpg,0,0,0.0045495545,Correct
+IMG0000049.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000049.jpg,0,FracAtlas/images/Non_fractured/IMG0000049.jpg,0,0,0.00064826565,Correct
+IMG0002998.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002998.jpg,1,FracAtlas/images/Fractured/IMG0002998.jpg,1,0,0.00756873,False Negative
+IMG0001007.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001007.jpg,1,FracAtlas/images/Fractured/IMG0001007.jpg,1,0,0.0024249947,False Negative
+IMG0003131.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003131.jpg,1,FracAtlas/images/Fractured/IMG0003131.jpg,1,0,0.021642134,False Negative
+IMG0002741.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002741.jpg,0,FracAtlas/images/Non_fractured/IMG0002741.jpg,0,0,0.003652107,Correct
+IMG0001200.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001200.jpg,1,FracAtlas/images/Fractured/IMG0001200.jpg,1,0,0.0034101577,False Negative
+IMG0002257.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002257.jpg,0,FracAtlas/images/Non_fractured/IMG0002257.jpg,0,0,0.037158843,Correct
+IMG0001662.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001662.jpg,0,FracAtlas/images/Non_fractured/IMG0001662.jpg,0,1,0.95466805,False Positive
+IMG0003794.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003794.jpg,0,FracAtlas/images/Non_fractured/IMG0003794.jpg,0,0,0.00034239382,Correct
+IMG0001919.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001919.jpg,0,FracAtlas/images/Non_fractured/IMG0001919.jpg,0,0,2.7034192e-05,Correct
+IMG0001245.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001245.jpg,0,FracAtlas/images/Non_fractured/IMG0001245.jpg,0,0,0.00044591798,Correct
+IMG0003075.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003075.jpg,0,FracAtlas/images/Non_fractured/IMG0003075.jpg,0,0,0.045902118,Correct
+IMG0003623.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003623.jpg,0,FracAtlas/images/Non_fractured/IMG0003623.jpg,0,0,0.0009892413,Correct
+IMG0002050.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002050.jpg,0,FracAtlas/images/Non_fractured/IMG0002050.jpg,0,0,0.00107509,Correct
+IMG0003077.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003077.jpg,1,FracAtlas/images/Fractured/IMG0003077.jpg,1,0,0.0009081193,False Negative
+IMG0002287.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002287.jpg,1,FracAtlas/images/Fractured/IMG0002287.jpg,1,1,0.9987741,Correct
+IMG0000815.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000815.jpg,0,FracAtlas/images/Non_fractured/IMG0000815.jpg,0,0,0.00040804528,Correct
+IMG0002480.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002480.jpg,1,FracAtlas/images/Fractured/IMG0002480.jpg,1,1,0.9998373,Correct
+IMG0000138.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000138.jpg,0,FracAtlas/images/Non_fractured/IMG0000138.jpg,0,0,0.002241139,Correct
+IMG0001661.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001661.jpg,0,FracAtlas/images/Non_fractured/IMG0001661.jpg,0,0,6.271726e-05,Correct
+IMG0003366.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003366.jpg,0,FracAtlas/images/Non_fractured/IMG0003366.jpg,0,0,0.0001738005,Correct
+IMG0001401.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001401.jpg,0,FracAtlas/images/Non_fractured/IMG0001401.jpg,0,0,0.00015379365,Correct
+IMG0001303.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001303.jpg,0,FracAtlas/images/Non_fractured/IMG0001303.jpg,0,0,0.0073150154,Correct
+IMG0000741.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000741.jpg,0,FracAtlas/images/Non_fractured/IMG0000741.jpg,0,0,0.00027758468,Correct
+IMG0003004.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003004.jpg,0,FracAtlas/images/Non_fractured/IMG0003004.jpg,0,0,0.008497085,Correct
+IMG0001596.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001596.jpg,0,FracAtlas/images/Non_fractured/IMG0001596.jpg,0,0,0.0009920496,Correct
+IMG0001065.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001065.jpg,0,FracAtlas/images/Non_fractured/IMG0001065.jpg,0,0,0.0017618604,Correct
+IMG0002023.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002023.jpg,0,FracAtlas/images/Non_fractured/IMG0002023.jpg,0,0,0.00020823065,Correct
+IMG0003280.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003280.jpg,1,FracAtlas/images/Fractured/IMG0003280.jpg,1,1,0.5998875,Correct
+IMG0000770.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000770.jpg,0,FracAtlas/images/Non_fractured/IMG0000770.jpg,0,0,0.0045990953,Correct
+IMG0000316.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000316.jpg,0,FracAtlas/images/Non_fractured/IMG0000316.jpg,0,0,0.00016872046,Correct
+IMG0000074.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000074.jpg,0,FracAtlas/images/Non_fractured/IMG0000074.jpg,0,0,0.00032942393,Correct
+IMG0003181.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003181.jpg,0,FracAtlas/images/Non_fractured/IMG0003181.jpg,0,0,9.873797e-05,Correct
+IMG0002831.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002831.jpg,1,FracAtlas/images/Fractured/IMG0002831.jpg,1,1,0.99944144,Correct
+IMG0001205.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001205.jpg,0,FracAtlas/images/Non_fractured/IMG0001205.jpg,0,0,0.0020343359,Correct
+IMG0000892.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000892.jpg,0,FracAtlas/images/Non_fractured/IMG0000892.jpg,0,0,0.002217895,Correct
+IMG0001033.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001033.jpg,0,FracAtlas/images/Non_fractured/IMG0001033.jpg,0,0,0.0035036334,Correct
+IMG0003868.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003868.jpg,0,FracAtlas/images/Non_fractured/IMG0003868.jpg,0,0,0.0064587053,Correct
+IMG0003917.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003917.jpg,0,FracAtlas/images/Non_fractured/IMG0003917.jpg,0,0,0.008236261,Correct
+IMG0000556.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000556.jpg,0,FracAtlas/images/Non_fractured/IMG0000556.jpg,0,0,0.0032296514,Correct
+IMG0003860.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003860.jpg,0,FracAtlas/images/Non_fractured/IMG0003860.jpg,0,0,0.012884545,Correct
+IMG0001312.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001312.jpg,0,FracAtlas/images/Non_fractured/IMG0001312.jpg,0,0,0.0042801523,Correct
+IMG0001204.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001204.jpg,0,FracAtlas/images/Non_fractured/IMG0001204.jpg,0,0,0.0013619226,Correct
+IMG0001587.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001587.jpg,0,FracAtlas/images/Non_fractured/IMG0001587.jpg,0,0,0.003929126,Correct
+IMG0000325.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000325.jpg,0,FracAtlas/images/Non_fractured/IMG0000325.jpg,0,0,0.00015735583,Correct
+IMG0004299.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004299.jpg,0,FracAtlas/images/Non_fractured/IMG0004299.jpg,0,0,0.0077868663,Correct
+IMG0002762.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002762.jpg,0,FracAtlas/images/Non_fractured/IMG0002762.jpg,0,0,0.0027093105,Correct
+IMG0003048.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003048.jpg,0,FracAtlas/images/Non_fractured/IMG0003048.jpg,0,0,0.02420055,Correct
+IMG0000416.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000416.jpg,0,FracAtlas/images/Non_fractured/IMG0000416.jpg,0,0,0.01422405,Correct
+IMG0003559.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003559.jpg,0,FracAtlas/images/Non_fractured/IMG0003559.jpg,0,0,0.00021761247,Correct
+IMG0002038.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002038.jpg,0,FracAtlas/images/Non_fractured/IMG0002038.jpg,0,0,0.00015026635,Correct
+IMG0000037.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000037.jpg,0,FracAtlas/images/Non_fractured/IMG0000037.jpg,0,0,0.0011124117,Correct
+IMG0000475.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000475.jpg,0,FracAtlas/images/Non_fractured/IMG0000475.jpg,0,0,0.00020914155,Correct
+IMG0003264.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003264.jpg,1,FracAtlas/images/Fractured/IMG0003264.jpg,1,1,0.97993946,Correct
+IMG0002106.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002106.jpg,1,FracAtlas/images/Fractured/IMG0002106.jpg,1,0,0.00062331435,False Negative
+IMG0001835.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001835.jpg,0,FracAtlas/images/Non_fractured/IMG0001835.jpg,0,0,0.006602057,Correct
+IMG0002842.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002842.jpg,0,FracAtlas/images/Non_fractured/IMG0002842.jpg,0,0,0.000641273,Correct
+IMG0002053.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002053.jpg,0,FracAtlas/images/Non_fractured/IMG0002053.jpg,0,0,0.009428685,Correct
+IMG0003539.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003539.jpg,0,FracAtlas/images/Non_fractured/IMG0003539.jpg,0,0,0.0014060444,Correct
+IMG0000427.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000427.jpg,0,FracAtlas/images/Non_fractured/IMG0000427.jpg,0,0,0.0010180018,Correct
+IMG0000699.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000699.jpg,0,FracAtlas/images/Non_fractured/IMG0000699.jpg,0,0,0.00047936375,Correct
+IMG0004169.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004169.jpg,0,FracAtlas/images/Non_fractured/IMG0004169.jpg,0,0,0.00074689544,Correct
+IMG0002062.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002062.jpg,0,FracAtlas/images/Non_fractured/IMG0002062.jpg,0,0,0.0001301401,Correct
+IMG0002327.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002327.jpg,1,FracAtlas/images/Fractured/IMG0002327.jpg,1,1,0.9995877,Correct
+IMG0000519.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000519.jpg,0,FracAtlas/images/Non_fractured/IMG0000519.jpg,0,0,0.00075184886,Correct
+IMG0001241.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001241.jpg,0,FracAtlas/images/Non_fractured/IMG0001241.jpg,0,0,0.17939918,Correct
+IMG0003322.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003322.jpg,0,FracAtlas/images/Non_fractured/IMG0003322.jpg,0,0,0.02700046,Correct
+IMG0001761.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001761.jpg,0,FracAtlas/images/Non_fractured/IMG0001761.jpg,0,0,4.0680145e-05,Correct
+IMG0001964.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001964.jpg,1,FracAtlas/images/Fractured/IMG0001964.jpg,1,1,0.9084724,Correct
+IMG0001418.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001418.jpg,0,FracAtlas/images/Non_fractured/IMG0001418.jpg,0,0,0.0019542307,Correct
+IMG0003450.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003450.jpg,0,FracAtlas/images/Non_fractured/IMG0003450.jpg,0,0,0.0014756199,Correct
+IMG0002862.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002862.jpg,0,FracAtlas/images/Non_fractured/IMG0002862.jpg,0,0,0.058354173,Correct
+IMG0000290.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000290.jpg,0,FracAtlas/images/Non_fractured/IMG0000290.jpg,0,0,0.15676911,Correct
+IMG0001622.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001622.jpg,0,FracAtlas/images/Non_fractured/IMG0001622.jpg,0,0,0.35548598,Correct
+IMG0002056.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002056.jpg,0,FracAtlas/images/Non_fractured/IMG0002056.jpg,0,0,0.00095401163,Correct
+IMG0002871.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002871.jpg,0,FracAtlas/images/Non_fractured/IMG0002871.jpg,0,0,0.0033030973,Correct
+IMG0001306.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001306.jpg,0,FracAtlas/images/Non_fractured/IMG0001306.jpg,0,0,0.0061393054,Correct
+IMG0000362.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000362.jpg,0,FracAtlas/images/Non_fractured/IMG0000362.jpg,0,0,0.0007386467,Correct
+IMG0001212.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001212.jpg,0,FracAtlas/images/Non_fractured/IMG0001212.jpg,0,0,0.0010584017,Correct
+IMG0002869.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002869.jpg,0,FracAtlas/images/Non_fractured/IMG0002869.jpg,0,0,0.0006709952,Correct
+IMG0004179.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004179.jpg,0,FracAtlas/images/Non_fractured/IMG0004179.jpg,0,0,0.0020025822,Correct
+IMG0000920.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000920.jpg,0,FracAtlas/images/Non_fractured/IMG0000920.jpg,0,0,0.024252482,Correct
+IMG0000251.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000251.jpg,0,FracAtlas/images/Non_fractured/IMG0000251.jpg,0,0,0.0019644913,Correct
+IMG0001382.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001382.jpg,1,FracAtlas/images/Fractured/IMG0001382.jpg,1,1,0.99991965,Correct
+IMG0001143.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001143.jpg,0,FracAtlas/images/Non_fractured/IMG0001143.jpg,0,0,0.00054487423,Correct
+IMG0001384.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001384.jpg,0,FracAtlas/images/Non_fractured/IMG0001384.jpg,0,0,0.002728298,Correct
+IMG0001821.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001821.jpg,0,FracAtlas/images/Non_fractured/IMG0001821.jpg,0,0,0.00014919741,Correct
+IMG0001697.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001697.jpg,0,FracAtlas/images/Non_fractured/IMG0001697.jpg,0,0,0.00077708083,Correct
+IMG0002688.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002688.jpg,0,FracAtlas/images/Non_fractured/IMG0002688.jpg,0,0,0.003368512,Correct
+IMG0000766.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000766.jpg,0,FracAtlas/images/Non_fractured/IMG0000766.jpg,0,0,0.0038479795,Correct
+IMG0003151.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003151.jpg,0,FracAtlas/images/Non_fractured/IMG0003151.jpg,0,0,0.00718044,Correct
+IMG0003693.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003693.jpg,0,FracAtlas/images/Non_fractured/IMG0003693.jpg,0,0,0.0030704092,Correct
+IMG0002113.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002113.jpg,0,FracAtlas/images/Non_fractured/IMG0002113.jpg,0,0,0.0003779581,Correct
+IMG0002222.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002222.jpg,0,FracAtlas/images/Non_fractured/IMG0002222.jpg,0,0,0.021693898,Correct
+IMG0004288.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004288.jpg,0,FracAtlas/images/Non_fractured/IMG0004288.jpg,0,0,0.00040270342,Correct
+IMG0000512.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000512.jpg,0,FracAtlas/images/Non_fractured/IMG0000512.jpg,0,0,0.16611089,Correct
+IMG0002271.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002271.jpg,0,FracAtlas/images/Non_fractured/IMG0002271.jpg,0,0,0.002471819,Correct
+IMG0001398.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001398.jpg,0,FracAtlas/images/Non_fractured/IMG0001398.jpg,0,0,0.0008873534,Correct
+IMG0002944.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002944.jpg,0,FracAtlas/images/Non_fractured/IMG0002944.jpg,0,0,0.00035448547,Correct
+IMG0000689.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000689.jpg,0,FracAtlas/images/Non_fractured/IMG0000689.jpg,0,0,0.0016557361,Correct
+IMG0001344.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001344.jpg,0,FracAtlas/images/Non_fractured/IMG0001344.jpg,0,1,0.974512,False Positive
+IMG0000085.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000085.jpg,0,FracAtlas/images/Non_fractured/IMG0000085.jpg,0,0,0.006023987,Correct
+IMG0001815.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001815.jpg,0,FracAtlas/images/Non_fractured/IMG0001815.jpg,0,0,0.0005320933,Correct
+IMG0002047.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002047.jpg,0,FracAtlas/images/Non_fractured/IMG0002047.jpg,0,0,7.446967e-05,Correct
+IMG0003399.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003399.jpg,1,FracAtlas/images/Fractured/IMG0003399.jpg,1,1,0.93625605,Correct
+IMG0003113.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003113.jpg,0,FracAtlas/images/Non_fractured/IMG0003113.jpg,0,0,0.0014215594,Correct
+IMG0001420.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001420.jpg,0,FracAtlas/images/Non_fractured/IMG0001420.jpg,0,0,0.0007654276,Correct
+IMG0002611.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002611.jpg,1,FracAtlas/images/Fractured/IMG0002611.jpg,1,1,0.8575812,Correct
+IMG0001233.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001233.jpg,0,FracAtlas/images/Non_fractured/IMG0001233.jpg,0,0,0.003537158,Correct
+IMG0003149.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003149.jpg,0,FracAtlas/images/Non_fractured/IMG0003149.jpg,0,0,0.0014756239,Correct
+IMG0000922.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000922.jpg,0,FracAtlas/images/Non_fractured/IMG0000922.jpg,0,0,0.001818678,Correct
+IMG0001084.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001084.jpg,0,FracAtlas/images/Non_fractured/IMG0001084.jpg,0,0,0.005128542,Correct
+IMG0000235.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000235.jpg,0,FracAtlas/images/Non_fractured/IMG0000235.jpg,0,0,0.0029007501,Correct
+IMG0003964.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003964.jpg,0,FracAtlas/images/Non_fractured/IMG0003964.jpg,0,0,0.004761421,Correct
+IMG0002766.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002766.jpg,0,FracAtlas/images/Non_fractured/IMG0002766.jpg,0,0,0.15697122,Correct
+IMG0001979.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001979.jpg,0,FracAtlas/images/Non_fractured/IMG0001979.jpg,0,0,0.00072729355,Correct
+IMG0000411.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000411.jpg,0,FracAtlas/images/Non_fractured/IMG0000411.jpg,0,0,0.00032031842,Correct
+IMG0002771.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002771.jpg,0,FracAtlas/images/Non_fractured/IMG0002771.jpg,0,0,0.0027266564,Correct
+IMG0001931.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001931.jpg,0,FracAtlas/images/Non_fractured/IMG0001931.jpg,0,0,0.0130466195,Correct
+IMG0003606.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003606.jpg,0,FracAtlas/images/Non_fractured/IMG0003606.jpg,0,0,0.000565725,Correct
+IMG0003903.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003903.jpg,0,FracAtlas/images/Non_fractured/IMG0003903.jpg,0,0,0.00014037568,Correct
+IMG0002542.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002542.jpg,1,FracAtlas/images/Fractured/IMG0002542.jpg,1,1,0.9819723,Correct
+IMG0001734.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001734.jpg,0,FracAtlas/images/Non_fractured/IMG0001734.jpg,0,0,0.00045390383,Correct
+IMG0003426.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003426.jpg,0,FracAtlas/images/Non_fractured/IMG0003426.jpg,0,0,0.0005147159,Correct
+IMG0001545.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001545.jpg,0,FracAtlas/images/Non_fractured/IMG0001545.jpg,0,0,0.0014574608,Correct
+IMG0000881.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000881.jpg,0,FracAtlas/images/Non_fractured/IMG0000881.jpg,0,0,0.0010990734,Correct
+IMG0003905.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003905.jpg,1,FracAtlas/images/Fractured/IMG0003905.jpg,1,1,0.9998022,Correct
+IMG0003812.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003812.jpg,1,FracAtlas/images/Fractured/IMG0003812.jpg,1,1,0.7256951,Correct
+IMG0000798.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000798.jpg,0,FracAtlas/images/Non_fractured/IMG0000798.jpg,0,0,0.00031459148,Correct
+IMG0003516.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003516.jpg,0,FracAtlas/images/Non_fractured/IMG0003516.jpg,0,0,0.04399349,Correct
+IMG0001139.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001139.jpg,0,FracAtlas/images/Non_fractured/IMG0001139.jpg,0,0,0.002979743,Correct
+IMG0000513.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000513.jpg,0,FracAtlas/images/Non_fractured/IMG0000513.jpg,0,0,0.019535732,Correct
+IMG0000735.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000735.jpg,0,FracAtlas/images/Non_fractured/IMG0000735.jpg,0,0,0.0006374545,Correct
+IMG0001051.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001051.jpg,0,FracAtlas/images/Non_fractured/IMG0001051.jpg,0,0,0.0015328856,Correct
+IMG0001331.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001331.jpg,0,FracAtlas/images/Non_fractured/IMG0001331.jpg,0,0,0.0005749686,Correct
+IMG0001468.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001468.jpg,0,FracAtlas/images/Non_fractured/IMG0001468.jpg,0,0,0.0017239181,Correct
+IMG0002704.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002704.jpg,1,FracAtlas/images/Fractured/IMG0002704.jpg,1,0,0.001196461,False Negative
+IMG0002692.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002692.jpg,0,FracAtlas/images/Non_fractured/IMG0002692.jpg,0,0,0.0011677826,Correct
+IMG0002102.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002102.jpg,0,FracAtlas/images/Non_fractured/IMG0002102.jpg,0,1,0.99776983,False Positive
+IMG0002544.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002544.jpg,1,FracAtlas/images/Fractured/IMG0002544.jpg,1,1,0.9014416,Correct
+IMG0001352.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001352.jpg,0,FracAtlas/images/Non_fractured/IMG0001352.jpg,0,0,0.093042396,Correct
+IMG0000219.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000219.jpg,0,FracAtlas/images/Non_fractured/IMG0000219.jpg,0,0,7.0587754e-05,Correct
+IMG0003601.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003601.jpg,0,FracAtlas/images/Non_fractured/IMG0003601.jpg,0,0,0.00061143446,Correct
+IMG0002910.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002910.jpg,0,FracAtlas/images/Non_fractured/IMG0002910.jpg,0,0,0.0009092128,Correct
+IMG0002231.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002231.jpg,0,FracAtlas/images/Non_fractured/IMG0002231.jpg,0,0,0.05447607,Correct
+IMG0002724.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002724.jpg,0,FracAtlas/images/Non_fractured/IMG0002724.jpg,0,0,0.0008049565,Correct
+IMG0001637.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001637.jpg,0,FracAtlas/images/Non_fractured/IMG0001637.jpg,0,0,0.0019664809,Correct
+IMG0001102.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001102.jpg,0,FracAtlas/images/Non_fractured/IMG0001102.jpg,0,0,0.14187449,Correct
+IMG0002197.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002197.jpg,0,FracAtlas/images/Non_fractured/IMG0002197.jpg,0,0,0.002068431,Correct
+IMG0001950.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001950.jpg,0,FracAtlas/images/Non_fractured/IMG0001950.jpg,0,0,0.0016943444,Correct
+IMG0001249.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001249.jpg,0,FracAtlas/images/Non_fractured/IMG0001249.jpg,0,0,0.0026546232,Correct
+IMG0002562.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002562.jpg,1,FracAtlas/images/Fractured/IMG0002562.jpg,1,1,0.99980634,Correct
+IMG0002220.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002220.jpg,0,FracAtlas/images/Non_fractured/IMG0002220.jpg,0,0,0.06996792,Correct
+IMG0002011.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002011.jpg,0,FracAtlas/images/Non_fractured/IMG0002011.jpg,0,0,0.00036274115,Correct
+IMG0001957.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001957.jpg,0,FracAtlas/images/Non_fractured/IMG0001957.jpg,0,0,8.27059e-05,Correct
+IMG0002899.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002899.jpg,0,FracAtlas/images/Non_fractured/IMG0002899.jpg,0,0,0.006304899,Correct
+IMG0001463.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001463.jpg,0,FracAtlas/images/Non_fractured/IMG0001463.jpg,0,0,0.009189751,Correct
+IMG0003164.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003164.jpg,1,FracAtlas/images/Fractured/IMG0003164.jpg,1,1,0.927768,Correct
+IMG0003148.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003148.jpg,0,FracAtlas/images/Non_fractured/IMG0003148.jpg,0,0,0.027077818,Correct
+IMG0000563.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000563.jpg,0,FracAtlas/images/Non_fractured/IMG0000563.jpg,0,0,0.00022036606,Correct
+IMG0001611.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001611.jpg,0,FracAtlas/images/Non_fractured/IMG0001611.jpg,0,1,0.98569125,False Positive
+IMG0002748.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002748.jpg,0,FracAtlas/images/Non_fractured/IMG0002748.jpg,0,0,0.0011399954,Correct
+IMG0000160.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000160.jpg,0,FracAtlas/images/Non_fractured/IMG0000160.jpg,0,0,0.002981995,Correct
+IMG0002501.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002501.jpg,1,FracAtlas/images/Fractured/IMG0002501.jpg,1,0,0.0027520598,False Negative
+IMG0004189.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004189.jpg,0,FracAtlas/images/Non_fractured/IMG0004189.jpg,0,0,4.8030448e-05,Correct
+IMG0003346.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003346.jpg,0,FracAtlas/images/Non_fractured/IMG0003346.jpg,0,0,0.031272687,Correct
+IMG0001227.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001227.jpg,0,FracAtlas/images/Non_fractured/IMG0001227.jpg,0,0,0.0019662976,Correct
+IMG0003120.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003120.jpg,0,FracAtlas/images/Non_fractured/IMG0003120.jpg,0,0,0.00681033,Correct
+IMG0002649.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002649.jpg,0,FracAtlas/images/Non_fractured/IMG0002649.jpg,0,0,2.0106114e-05,Correct
+IMG0001395.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001395.jpg,0,FracAtlas/images/Non_fractured/IMG0001395.jpg,0,0,0.044492986,Correct
+IMG0000765.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000765.jpg,0,FracAtlas/images/Non_fractured/IMG0000765.jpg,0,0,0.0010927978,Correct
+IMG0001976.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001976.jpg,0,FracAtlas/images/Non_fractured/IMG0001976.jpg,0,1,0.54425895,False Positive
+IMG0003741.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003741.jpg,0,FracAtlas/images/Non_fractured/IMG0003741.jpg,0,0,0.0009535876,Correct
+IMG0000921.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000921.jpg,0,FracAtlas/images/Non_fractured/IMG0000921.jpg,0,0,0.0008407023,Correct
+IMG0003591.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003591.jpg,0,FracAtlas/images/Non_fractured/IMG0003591.jpg,0,0,0.0016822419,Correct
+IMG0000072.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000072.jpg,0,FracAtlas/images/Non_fractured/IMG0000072.jpg,0,0,0.0013811154,Correct
+IMG0000863.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000863.jpg,0,FracAtlas/images/Non_fractured/IMG0000863.jpg,0,0,0.047744825,Correct
+IMG0001721.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001721.jpg,0,FracAtlas/images/Non_fractured/IMG0001721.jpg,0,0,0.03983064,Correct
+IMG0001798.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001798.jpg,0,FracAtlas/images/Non_fractured/IMG0001798.jpg,0,0,0.008117066,Correct
+IMG0003007.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003007.jpg,0,FracAtlas/images/Non_fractured/IMG0003007.jpg,0,0,0.055087388,Correct
+IMG0003969.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003969.jpg,0,FracAtlas/images/Non_fractured/IMG0003969.jpg,0,0,0.00052184245,Correct
+IMG0002252.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002252.jpg,0,FracAtlas/images/Non_fractured/IMG0002252.jpg,0,0,0.0011289956,Correct
+IMG0003604.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003604.jpg,0,FracAtlas/images/Non_fractured/IMG0003604.jpg,0,0,0.0012267873,Correct
+IMG0002152.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002152.jpg,0,FracAtlas/images/Non_fractured/IMG0002152.jpg,0,0,0.0002894651,Correct
+IMG0000209.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000209.jpg,0,FracAtlas/images/Non_fractured/IMG0000209.jpg,0,0,0.0010181982,Correct
+IMG0003428.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003428.jpg,0,FracAtlas/images/Non_fractured/IMG0003428.jpg,0,0,0.00069906766,Correct
+IMG0002498.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002498.jpg,1,FracAtlas/images/Fractured/IMG0002498.jpg,1,1,0.7175793,Correct
+IMG0002551.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002551.jpg,1,FracAtlas/images/Fractured/IMG0002551.jpg,1,0,0.013739762,False Negative
+IMG0000103.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000103.jpg,0,FracAtlas/images/Non_fractured/IMG0000103.jpg,0,0,0.00038427213,Correct
+IMG0001096.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001096.jpg,0,FracAtlas/images/Non_fractured/IMG0001096.jpg,0,0,0.0026612836,Correct
+IMG0001642.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001642.jpg,0,FracAtlas/images/Non_fractured/IMG0001642.jpg,0,0,0.0010128457,Correct
+IMG0000582.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000582.jpg,0,FracAtlas/images/Non_fractured/IMG0000582.jpg,0,0,0.007639748,Correct
+IMG0000261.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000261.jpg,1,FracAtlas/images/Fractured/IMG0000261.jpg,1,1,0.999647,Correct
+IMG0003337.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003337.jpg,0,FracAtlas/images/Non_fractured/IMG0003337.jpg,0,0,0.0006805439,Correct
+IMG0003846.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003846.jpg,0,FracAtlas/images/Non_fractured/IMG0003846.jpg,0,0,0.007337921,Correct
+IMG0004010.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004010.jpg,1,FracAtlas/images/Fractured/IMG0004010.jpg,1,1,0.9727726,Correct
+IMG0002721.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002721.jpg,0,FracAtlas/images/Non_fractured/IMG0002721.jpg,0,0,0.00040384964,Correct
+IMG0003986.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003986.jpg,0,FracAtlas/images/Non_fractured/IMG0003986.jpg,0,0,0.13456517,Correct
+IMG0003835.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003835.jpg,0,FracAtlas/images/Non_fractured/IMG0003835.jpg,0,0,3.568183e-05,Correct
+IMG0002939.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002939.jpg,0,FracAtlas/images/Non_fractured/IMG0002939.jpg,0,0,0.3083067,Correct
+IMG0000016.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000016.jpg,0,FracAtlas/images/Non_fractured/IMG0000016.jpg,0,1,0.9932006,False Positive
+IMG0002971.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002971.jpg,1,FracAtlas/images/Fractured/IMG0002971.jpg,1,0,0.0030890033,False Negative
+IMG0000220.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000220.jpg,0,FracAtlas/images/Non_fractured/IMG0000220.jpg,0,0,0.0022678562,Correct
+IMG0002389.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002389.jpg,1,FracAtlas/images/Fractured/IMG0002389.jpg,1,1,0.8724143,Correct
+IMG0002591.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002591.jpg,1,FracAtlas/images/Fractured/IMG0002591.jpg,1,1,0.99736255,Correct
+IMG0003959.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003959.jpg,0,FracAtlas/images/Non_fractured/IMG0003959.jpg,0,0,0.0045308014,Correct
+IMG0001763.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001763.jpg,1,FracAtlas/images/Fractured/IMG0001763.jpg,1,1,0.99880874,Correct
+IMG0000751.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000751.jpg,1,FracAtlas/images/Fractured/IMG0000751.jpg,1,0,0.2690964,False Negative
+IMG0002664.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002664.jpg,1,FracAtlas/images/Fractured/IMG0002664.jpg,1,0,0.022184651,False Negative
+IMG0000969.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000969.jpg,0,FracAtlas/images/Non_fractured/IMG0000969.jpg,0,0,0.018273152,Correct
+IMG0001494.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001494.jpg,1,FracAtlas/images/Fractured/IMG0001494.jpg,1,0,0.17604887,False Negative
+IMG0004043.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004043.jpg,1,FracAtlas/images/Fractured/IMG0004043.jpg,1,1,0.8846773,Correct
+IMG0000005.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000005.jpg,0,FracAtlas/images/Non_fractured/IMG0000005.jpg,0,0,1.6121981e-05,Correct
+IMG0002648.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002648.jpg,0,FracAtlas/images/Non_fractured/IMG0002648.jpg,0,0,0.00075699645,Correct
+IMG0000207.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000207.jpg,1,FracAtlas/images/Fractured/IMG0000207.jpg,1,0,0.0017056689,False Negative
+IMG0001998.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001998.jpg,0,FracAtlas/images/Non_fractured/IMG0001998.jpg,0,0,0.0053713857,Correct
+IMG0003390.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003390.jpg,0,FracAtlas/images/Non_fractured/IMG0003390.jpg,0,0,0.0006650631,Correct
+IMG0003324.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003324.jpg,0,FracAtlas/images/Non_fractured/IMG0003324.jpg,0,0,0.0008170954,Correct
+IMG0002097.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002097.jpg,0,FracAtlas/images/Non_fractured/IMG0002097.jpg,0,0,0.0029789188,Correct
+IMG0003561.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003561.jpg,0,FracAtlas/images/Non_fractured/IMG0003561.jpg,0,0,0.16009113,Correct
+IMG0003498.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003498.jpg,0,FracAtlas/images/Non_fractured/IMG0003498.jpg,0,0,0.00040000127,Correct
+IMG0000066.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000066.jpg,0,FracAtlas/images/Non_fractured/IMG0000066.jpg,0,0,0.0011395388,Correct
+IMG0004143.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004143.jpg,0,FracAtlas/images/Non_fractured/IMG0004143.jpg,0,0,0.0011859862,Correct
+IMG0003463.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003463.jpg,0,FracAtlas/images/Non_fractured/IMG0003463.jpg,0,0,0.003669769,Correct
+IMG0002064.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002064.jpg,0,FracAtlas/images/Non_fractured/IMG0002064.jpg,0,1,0.97890854,False Positive
+IMG0003536.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003536.jpg,0,FracAtlas/images/Non_fractured/IMG0003536.jpg,0,0,0.0002868051,Correct
+IMG0001253.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001253.jpg,0,FracAtlas/images/Non_fractured/IMG0001253.jpg,0,0,0.0009942728,Correct
+IMG0002890.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002890.jpg,0,FracAtlas/images/Non_fractured/IMG0002890.jpg,0,0,0.0004456779,Correct
+IMG0000114.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000114.jpg,0,FracAtlas/images/Non_fractured/IMG0000114.jpg,0,0,0.0007414639,Correct
+IMG0004079.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004079.jpg,0,FracAtlas/images/Non_fractured/IMG0004079.jpg,0,0,0.00037338035,Correct
+IMG0000045.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000045.jpg,0,FracAtlas/images/Non_fractured/IMG0000045.jpg,0,0,0.0004306059,Correct
+IMG0002621.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002621.jpg,1,FracAtlas/images/Fractured/IMG0002621.jpg,1,0,0.0076880436,False Negative
+IMG0003590.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003590.jpg,0,FracAtlas/images/Non_fractured/IMG0003590.jpg,0,0,0.0016874822,Correct
+IMG0002111.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002111.jpg,0,FracAtlas/images/Non_fractured/IMG0002111.jpg,0,0,0.0015277839,Correct
+IMG0000022.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000022.jpg,0,FracAtlas/images/Non_fractured/IMG0000022.jpg,0,0,0.01025601,Correct
+IMG0000569.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000569.jpg,0,FracAtlas/images/Non_fractured/IMG0000569.jpg,0,0,0.00077583926,Correct
+IMG0003360.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003360.jpg,0,FracAtlas/images/Non_fractured/IMG0003360.jpg,0,0,0.0074828863,Correct
+IMG0002010.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002010.jpg,0,FracAtlas/images/Non_fractured/IMG0002010.jpg,0,0,0.24269244,Correct
+IMG0004284.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004284.jpg,0,FracAtlas/images/Non_fractured/IMG0004284.jpg,0,0,0.00014311036,Correct
+IMG0001201.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001201.jpg,0,FracAtlas/images/Non_fractured/IMG0001201.jpg,0,1,0.9941902,False Positive
+IMG0002675.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002675.jpg,0,FracAtlas/images/Non_fractured/IMG0002675.jpg,0,0,0.00091645954,Correct
+IMG0002596.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002596.jpg,1,FracAtlas/images/Fractured/IMG0002596.jpg,1,1,0.9998665,Correct
+IMG0000478.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000478.jpg,0,FracAtlas/images/Non_fractured/IMG0000478.jpg,0,0,0.0004878474,Correct
+IMG0000858.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000858.jpg,0,FracAtlas/images/Non_fractured/IMG0000858.jpg,0,0,0.0004889125,Correct
+IMG0001837.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001837.jpg,0,FracAtlas/images/Non_fractured/IMG0001837.jpg,0,0,0.01285064,Correct
+IMG0001927.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001927.jpg,0,FracAtlas/images/Non_fractured/IMG0001927.jpg,0,0,0.00025886833,Correct
+IMG0002950.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002950.jpg,0,FracAtlas/images/Non_fractured/IMG0002950.jpg,0,0,0.001900202,Correct
+IMG0001239.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001239.jpg,0,FracAtlas/images/Non_fractured/IMG0001239.jpg,0,0,0.00082072045,Correct
+IMG0001409.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001409.jpg,0,FracAtlas/images/Non_fractured/IMG0001409.jpg,0,0,0.007900643,Correct
+IMG0002963.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002963.jpg,0,FracAtlas/images/Non_fractured/IMG0002963.jpg,0,0,0.0017130743,Correct
+IMG0001709.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001709.jpg,0,FracAtlas/images/Non_fractured/IMG0001709.jpg,0,0,0.00036262412,Correct
+IMG0003413.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003413.jpg,0,FracAtlas/images/Non_fractured/IMG0003413.jpg,0,0,0.07240274,Correct
+IMG0000466.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000466.jpg,1,FracAtlas/images/Fractured/IMG0000466.jpg,1,1,0.9999776,Correct
+IMG0001817.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001817.jpg,0,FracAtlas/images/Non_fractured/IMG0001817.jpg,0,0,0.002984958,Correct
+IMG0001412.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001412.jpg,0,FracAtlas/images/Non_fractured/IMG0001412.jpg,0,0,0.00069149834,Correct
+IMG0003519.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003519.jpg,1,FracAtlas/images/Fractured/IMG0003519.jpg,1,0,0.018899962,False Negative
+IMG0000914.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000914.jpg,0,FracAtlas/images/Non_fractured/IMG0000914.jpg,0,0,0.01067999,Correct
+IMG0003290.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003290.jpg,0,FracAtlas/images/Non_fractured/IMG0003290.jpg,0,0,0.0037315134,Correct
+IMG0003803.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003803.jpg,1,FracAtlas/images/Fractured/IMG0003803.jpg,1,0,0.0016352425,False Negative
+IMG0001600.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001600.jpg,0,FracAtlas/images/Non_fractured/IMG0001600.jpg,0,0,0.0007727223,Correct
+IMG0001818.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001818.jpg,0,FracAtlas/images/Non_fractured/IMG0001818.jpg,0,0,0.0031035452,Correct
+IMG0003071.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003071.jpg,0,FracAtlas/images/Non_fractured/IMG0003071.jpg,0,0,0.0023613786,Correct
+IMG0000254.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000254.jpg,0,FracAtlas/images/Non_fractured/IMG0000254.jpg,0,0,0.00025419952,Correct
+IMG0002550.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002550.jpg,1,FracAtlas/images/Fractured/IMG0002550.jpg,1,0,0.31370875,False Negative
+IMG0000629.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000629.jpg,0,FracAtlas/images/Non_fractured/IMG0000629.jpg,0,0,0.00019495602,Correct
+IMG0003499.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003499.jpg,0,FracAtlas/images/Non_fractured/IMG0003499.jpg,0,0,0.030192303,Correct
+IMG0003768.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003768.jpg,0,FracAtlas/images/Non_fractured/IMG0003768.jpg,0,0,0.0019142366,Correct
+IMG0002582.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002582.jpg,1,FracAtlas/images/Fractured/IMG0002582.jpg,1,1,0.9999862,Correct
+IMG0001111.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001111.jpg,0,FracAtlas/images/Non_fractured/IMG0001111.jpg,0,0,0.0016957104,Correct
+IMG0000307.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000307.jpg,1,FracAtlas/images/Fractured/IMG0000307.jpg,1,1,0.99886835,Correct
+IMG0000099.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000099.jpg,0,FracAtlas/images/Non_fractured/IMG0000099.jpg,0,0,0.0003840348,Correct
+IMG0000829.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000829.jpg,0,FracAtlas/images/Non_fractured/IMG0000829.jpg,0,0,0.0006473443,Correct
+IMG0001582.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001582.jpg,0,FracAtlas/images/Non_fractured/IMG0001582.jpg,0,0,0.0025555014,Correct
+IMG0004118.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004118.jpg,0,FracAtlas/images/Non_fractured/IMG0004118.jpg,0,0,0.003652107,Correct
+IMG0003823.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003823.jpg,0,FracAtlas/images/Non_fractured/IMG0003823.jpg,0,0,0.000650894,Correct
+IMG0003958.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003958.jpg,0,FracAtlas/images/Non_fractured/IMG0003958.jpg,0,0,0.003720505,Correct
+IMG0002201.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002201.jpg,0,FracAtlas/images/Non_fractured/IMG0002201.jpg,0,0,0.00060991995,Correct
+IMG0002066.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002066.jpg,0,FracAtlas/images/Non_fractured/IMG0002066.jpg,0,0,0.010123194,Correct
+IMG0002573.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002573.jpg,1,FracAtlas/images/Fractured/IMG0002573.jpg,1,1,0.8815304,Correct
+IMG0000186.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000186.jpg,0,FracAtlas/images/Non_fractured/IMG0000186.jpg,0,0,0.0012365263,Correct
+IMG0000174.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000174.jpg,0,FracAtlas/images/Non_fractured/IMG0000174.jpg,0,0,0.0014012716,Correct
+IMG0003362.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003362.jpg,0,FracAtlas/images/Non_fractured/IMG0003362.jpg,0,0,0.040028423,Correct
+IMG0003255.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003255.jpg,1,FracAtlas/images/Fractured/IMG0003255.jpg,1,1,0.99889874,Correct
+IMG0000447.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000447.jpg,0,FracAtlas/images/Non_fractured/IMG0000447.jpg,0,0,0.007058182,Correct
+IMG0002407.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002407.jpg,1,FracAtlas/images/Fractured/IMG0002407.jpg,1,0,0.028187629,False Negative
+IMG0000216.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000216.jpg,0,FracAtlas/images/Non_fractured/IMG0000216.jpg,0,0,0.00040951787,Correct
+IMG0001163.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001163.jpg,0,FracAtlas/images/Non_fractured/IMG0001163.jpg,0,0,3.6666454e-05,Correct
+IMG0003520.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003520.jpg,1,FracAtlas/images/Fractured/IMG0003520.jpg,1,0,0.00089309574,False Negative
+IMG0001985.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001985.jpg,0,FracAtlas/images/Non_fractured/IMG0001985.jpg,0,0,0.00068311684,Correct
+IMG0000088.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000088.jpg,0,FracAtlas/images/Non_fractured/IMG0000088.jpg,0,0,0.0016111396,Correct
+IMG0003493.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003493.jpg,0,FracAtlas/images/Non_fractured/IMG0003493.jpg,0,0,0.007522085,Correct
+IMG0000871.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000871.jpg,0,FracAtlas/images/Non_fractured/IMG0000871.jpg,0,0,0.000475889,Correct
+IMG0000799.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000799.jpg,0,FracAtlas/images/Non_fractured/IMG0000799.jpg,0,0,0.4793251,Correct
+IMG0003853.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003853.jpg,0,FracAtlas/images/Non_fractured/IMG0003853.jpg,0,0,0.0033013802,Correct
+IMG0001049.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001049.jpg,0,FracAtlas/images/Non_fractured/IMG0001049.jpg,0,0,0.0012371718,Correct
+IMG0002000.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002000.jpg,0,FracAtlas/images/Non_fractured/IMG0002000.jpg,0,0,0.0008122911,Correct
+IMG0000833.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000833.jpg,0,FracAtlas/images/Non_fractured/IMG0000833.jpg,0,0,0.0021210578,Correct
+IMG0000715.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000715.jpg,0,FracAtlas/images/Non_fractured/IMG0000715.jpg,0,0,0.00012507306,Correct
+IMG0002836.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002836.jpg,0,FracAtlas/images/Non_fractured/IMG0002836.jpg,0,0,0.0014923824,Correct
+IMG0001173.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001173.jpg,0,FracAtlas/images/Non_fractured/IMG0001173.jpg,0,0,0.00019870189,Correct
+IMG0002420.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002420.jpg,1,FracAtlas/images/Fractured/IMG0002420.jpg,1,1,0.9560284,Correct
+IMG0001502.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001502.jpg,0,FracAtlas/images/Non_fractured/IMG0001502.jpg,0,0,0.0012198809,Correct
+IMG0003057.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003057.jpg,0,FracAtlas/images/Non_fractured/IMG0003057.jpg,0,0,0.00069789146,Correct
+IMG0001106.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001106.jpg,0,FracAtlas/images/Non_fractured/IMG0001106.jpg,0,0,0.00023008906,Correct
+IMG0001240.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001240.jpg,0,FracAtlas/images/Non_fractured/IMG0001240.jpg,0,0,0.0012085411,Correct
+IMG0001948.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001948.jpg,1,FracAtlas/images/Fractured/IMG0001948.jpg,1,1,0.9878377,Correct
+IMG0001906.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001906.jpg,0,FracAtlas/images/Non_fractured/IMG0001906.jpg,0,0,8.08334e-05,Correct
+IMG0001647.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001647.jpg,0,FracAtlas/images/Non_fractured/IMG0001647.jpg,0,0,0.0005587997,Correct
+IMG0002178.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002178.jpg,0,FracAtlas/images/Non_fractured/IMG0002178.jpg,0,0,0.00041682113,Correct
+IMG0003208.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003208.jpg,0,FracAtlas/images/Non_fractured/IMG0003208.jpg,0,0,0.007230107,Correct
+IMG0002945.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002945.jpg,1,FracAtlas/images/Fractured/IMG0002945.jpg,1,1,0.9943786,Correct
+IMG0002617.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002617.jpg,1,FracAtlas/images/Fractured/IMG0002617.jpg,1,0,0.0002646541,False Negative
+IMG0003825.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003825.jpg,0,FracAtlas/images/Non_fractured/IMG0003825.jpg,0,0,0.0001029408,Correct
+IMG0003235.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003235.jpg,0,FracAtlas/images/Non_fractured/IMG0003235.jpg,0,0,7.0443515e-05,Correct
+IMG0003757.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003757.jpg,0,FracAtlas/images/Non_fractured/IMG0003757.jpg,0,0,0.003624078,Correct
+IMG0003827.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003827.jpg,0,FracAtlas/images/Non_fractured/IMG0003827.jpg,0,0,0.0020396993,Correct
+IMG0002361.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002361.jpg,1,FracAtlas/images/Fractured/IMG0002361.jpg,1,0,0.027606959,False Negative
+IMG0000423.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000423.jpg,0,FracAtlas/images/Non_fractured/IMG0000423.jpg,0,0,0.37135723,Correct
+IMG0003780.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003780.jpg,0,FracAtlas/images/Non_fractured/IMG0003780.jpg,0,0,0.007265535,Correct
+IMG0003790.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003790.jpg,0,FracAtlas/images/Non_fractured/IMG0003790.jpg,0,0,0.0022694082,Correct
+IMG0004286.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0004286.jpg,0,FracAtlas/images/Non_fractured/IMG0004286.jpg,0,0,0.047283586,Correct
+IMG0002229.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002229.jpg,0,FracAtlas/images/Non_fractured/IMG0002229.jpg,0,0,0.0019179829,Correct
+IMG0003165.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003165.jpg,1,FracAtlas/images/Fractured/IMG0003165.jpg,1,1,0.99976903,Correct
+IMG0000618.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000618.jpg,0,FracAtlas/images/Non_fractured/IMG0000618.jpg,0,0,0.0010909287,Correct
+IMG0002157.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0002157.jpg,0,FracAtlas/images/Non_fractured/IMG0002157.jpg,0,0,0.0023988818,Correct
+IMG0003091.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003091.jpg,0,FracAtlas/images/Non_fractured/IMG0003091.jpg,0,0,0.00031955255,Correct
+IMG0000571.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000571.jpg,0,FracAtlas/images/Non_fractured/IMG0000571.jpg,0,0,0.024271887,Correct
+IMG0000053.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0000053.jpg,0,FracAtlas/images/Non_fractured/IMG0000053.jpg,0,0,0.00073855557,Correct
+IMG0003619.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003619.jpg,1,FracAtlas/images/Fractured/IMG0003619.jpg,1,0,0.36196703,False Negative
+IMG0001935.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0001935.jpg,0,FracAtlas/images/Non_fractured/IMG0001935.jpg,0,0,0.013115234,Correct
+IMG0003079.jpg,/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Classification/images/IMG0003079.jpg,0,FracAtlas/images/Non_fractured/IMG0003079.jpg,0,0,0.041169055,Correct

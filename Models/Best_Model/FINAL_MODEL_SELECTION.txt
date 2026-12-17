@@ -1,0 +1,18 @@
+
+FINAL MODEL SELECTION
+
+Primary Model: DenseNet121 Baseline
+
+Reason:
+1. Highest baseline test accuracy: 90.21%
+2. Highest baseline fracture F1-score: 69.39%
+3. Highest baseline fracture precision: 77.27%
+4. Lowest baseline FNR: 37.04%
+5. Best baseline calibration metrics.
+
+Secondary Experiment:
+Robustness-trained ResNet50, DenseNet121 and EfficientNetB0.
+
+Important Limitation:
+DenseNet121 missed 40 out of 108 fractured test images.
+The model is a research prototype and not a clinical diagnostic tool.

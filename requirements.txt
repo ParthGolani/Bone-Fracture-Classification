@@ -1,0 +1,11 @@
+# Backend and Streamlit web application dependencies.
+# Note for Windows + Python 3.14 with Smart App Control enabled:
+#   python -m pip install torch==2.10.0+cpu torchvision==0.25.0+cpu --index-url https://download.pytorch.org/whl/cpu
+#   python -m pip install pandas==2.3.3 streamlit matplotlib numpy Pillow
+torch>=2.10.0
+torchvision>=0.25.0
+numpy>=2.0.0
+Pillow>=10.0.0
+streamlit>=1.68.0
+matplotlib>=3.11.0
+pandas==2.3.3

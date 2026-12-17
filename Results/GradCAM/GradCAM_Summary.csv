@@ -1,0 +1,10 @@
+image_id,category,true_label,predicted_label,fracture_probability,saved_path
+IMG0002527.jpg,TP,1,1,0.9999914169311523,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/TP/IMG0002527.jpg_GradCAM.png
+IMG0002384.jpg,TP,1,1,0.9999914169311523,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/TP/IMG0002384.jpg_GradCAM.png
+IMG0002456.jpg,TP,1,1,0.9854043126106262,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/TP/IMG0002456.jpg_GradCAM.png
+IMG0002424.jpg,FN,1,0,0.0005682564806193113,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/FN/IMG0002424.jpg_GradCAM.png
+IMG0000319.jpg,FN,1,0,0.022496528923511505,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/FN/IMG0000319.jpg_GradCAM.png
+IMG0003586.jpg,FN,1,0,0.09644248336553574,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/FN/IMG0003586.jpg_GradCAM.png
+IMG0001254.jpg,FP,0,1,0.9982625842094421,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/FP/IMG0001254.jpg_GradCAM.png
+IMG0002219.jpg,FP,0,1,0.9946398138999939,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/FP/IMG0002219.jpg_GradCAM.png
+IMG0002242.jpg,FP,0,1,0.6264161467552185,/content/drive/MyDrive/Bone_Fracture_Research_Project/Results/GradCAM/FP/IMG0002242.jpg_GradCAM.png

@@ -1,0 +1,36 @@
+{
+  "project_title": "Reliable and Explainable Deep Learning for Bone Fracture Classification Under Domain Shift",
+  "dataset": "FracAtlas",
+  "zip_path": "/content/drive/MyDrive/Bone_Fracture_Research_Project/Dataset/Original_Zip/FracAtlas.zip",
+  "csv_member": "FracAtlas/dataset.csv",
+  "models": [
+    "ResNet50",
+    "DenseNet121",
+    "EfficientNetB0"
+  ],
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "seed": 42,
+  "image_size": 224,
+  "epochs_max": 20,
+  "early_stopping_patience": 5,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "class_weighted_loss": true,
+  "patient_level_split": false,
+  "patient_split_limitation": "No patient/group identifier available in selected CSV; image-level stratified split used.",
+  "domain_shifts": [
+    "brightness",
+    "contrast",
+    "noise",
+    "blur",
+    "resolution",
+    "compression",
+    "combined"
+  ],
+  "explainability": "Grad-CAM",
+  "clinical_use": false
+}
